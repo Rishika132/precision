@@ -1,0 +1,267 @@
+@import "@shopify/polaris/build/esm/styles.css";
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--p-color-bg-fill-hover) !important;
+  height: 100%;
+  color: #000 !important;
+}
+
+.bg-image {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.bg-image img {
+  width: 100%;
+  max-height: 100vh;
+}
+.main-login-page {
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.login-page {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+.login-page > div {
+  width: 30%;
+}
+.main-login-page {
+  background-image: url("/public/bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main-login-page .Polaris-TextField__Backdrop {
+  background-color: #c1dfe338 !important;
+}
+@media screen and (max-width: 749px) {
+  .bg-image {
+    display: none;
+  }
+  .main-login-page {
+    width: 100%;
+    padding: 0 15px;
+  }
+  .login-page > div {
+    width: 100%;
+  }
+}
+
+/* dasboard */
+
+.dasborad-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 100vh;
+}
+.left-side-content {
+  width: 15%;
+  height: auto;
+  background-color: #050505;
+  padding: 7px 0px 12px 0px;
+}
+.right-side-content {
+  width: 85%;
+  background-color: #f1f1f1;
+  overflow-y: auto;
+  height: 100vh;
+}
+.right-side-content .user-add-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-color: #fff;
+}
+span.Polaris-Icon {
+  margin: 0;
+}
+a.active {
+  background: #fff;
+  color: var(--p-color-bg-inverse) !important;
+}
+.left-side-content a:hover {
+  background: var(--p-color-bg-surface-magic-hover);
+  color: var(--p-color-bg-inverse) !important;
+}
+.Polaris-Thumbnail--sizeMedium {
+  margin: 0px 0px 20px 10px;
+}
+.Polaris-DataTable__Cell--numeric {
+  width: 120px;
+}
+.login-user-icon .Polaris-Icon {
+  width: 33px;
+  height: 33px;
+}
+.Polaris-DataTable__Table .Polaris-DataTable__Cell--numeric {
+  text-align: left;
+}
+.Polaris-TextField input:-internal-autofill-selected {
+  background-color: #c1dfe338 !important;
+}
+.Polaris-DataTable__Cell--sortable:nth-child(3) {
+  width: 130px;
+}
+.Polaris-DataTable__Cell--sortable:nth-child(4) {
+  width: 130px;
+}
+button#toggle {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  color: #fff;
+  display: none;
+  padding-right: 10px;
+}
+button#toggle .Polaris-Icon svg {
+  fill: #fff;
+  width: 30px;
+  height: 30px;
+}
+button#toggle .Polaris-Icon {
+  width: 25px;
+  height: 25px;
+}
+.toogle-close {
+  display: none;
+}
+#edit-icon .Polaris-Icon,
+#delete-icon .Polaris-Icon {
+  width: 16px;
+  height: 16px;
+}
+.Polaris-TextField .Polaris-TextField__Input {
+  min-width: 60px;
+}
+.Polaris-DataTable__Table .Polaris-LegacyStack {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.Polaris-DataTable__Table .Polaris-DataTable__Cell--firstColumn {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 1024px) {
+  .dasborad-content {
+    flex-wrap: wrap;
+  }
+  .left-side-content {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+  }
+  .right-side-content {
+    width: 100%;
+  }
+  .dashboard-options {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 300px;
+    height: 100%;
+    background: #000;
+    transition: left 0.3s ease-in-out;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+  }
+  .dashboard-options.open {
+    left: 0;
+  }
+  button#toggle {
+    display: block;
+  }
+  .toogle-close {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .Polaris-TextField__Spinner {
+    width: 1rem !important;
+  }
+  #PolarisPortalsContainer .Polaris-Modal-Dialog__Modal {
+    max-height: 100%;
+    position: relative;
+    max-width: 38.75rem;
+    margin: 0 auto;
+    border-radius: var(--p-border-radius-400);
+  }
+  #PolarisPortalsContainer .Polaris-Modal-Dialog__Container {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 620px) {
+  #PolarisPortalsContainer .Polaris-Modal-Dialog__Modal {
+    max-width: 27rem;
+  }
+}
+@media screen and (max-width: 450px) {
+  #PolarisPortalsContainer .Polaris-Modal-Dialog__Modal {
+    max-width: 19rem;
+  }
+}
+
+/* Custom CSS for slide-down and slide-up animations */
+
+.Polaris-Modal-Dialog {
+  animation: slideDown 0.6s ease-out forwards;
+}
+
+/* Slide-down animation */
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Slide-up animation for closing */
+.Polaris-Modal-Dialog--exiting {
+  animation: slideUp 0.3s ease-in forwards;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+
+/* Ensure modal is centered and responsive */
+.Polaris-Modal-Dialog {
+  max-width: 600px;
+  margin: 0 auto;
+  top: 10%;
+}
+
+/* Optional: Style for the modal content */
+.modal-content {
+  padding: 20px;
+  text-align: center;
+}
